@@ -11,6 +11,13 @@ to it through data engineering and research: first distributed data platforms an
 clustering at scale on Spark and Hadoop, later a master's on anomaly detection
 with ensembles. That's still how I think about retrieval.
 
+I'm particularly interested in:
+
+- Search and retrieval systems
+- Agentic workflows and AI-assisted development
+- LLM-powered systems at scale
+- Anomaly detection and ensemble methods
+
 ## Work
 
 <h3>Search engineering</h3>
