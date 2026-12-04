@@ -9,7 +9,7 @@ layout: default
 I'm a senior software engineer at Envato in Melbourne, working on search. I came
 to it through data engineering and research: first distributed data platforms and
 clustering at scale on Spark and Hadoop, later a master's on anomaly detection
-with ensembles. That's still how I think about retrieval.
+with ensembles.
 
 I'm particularly interested in:
 
